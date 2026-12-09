@@ -1,6 +1,6 @@
 Public belittlement always plays a role.
 Die öffentliche Abwertung spielt immer eine Rolle.
-- der Mensch
+Der Mensch
 
 Der öffentliche Raum kann nicht konditional sein, was er aber sein soll
 – und seine Freiheit ist nicht gebunden an Kategorie und Zuordnung,
